@@ -942,16 +942,16 @@
     "commits": 34
   },
   "DiProjOrcestra/GR7-Seguro": {
-    "total_count": 443,
-    "adds": 11012,
-    "dels": 6448,
-    "commits": 114
+    "total_count": 0,
+    "adds": 0,
+    "dels": 0,
+    "commits": 0
   },
   "nicolejovita/nicolejovita": {
-    "total_count": 92,
-    "adds": 2802,
-    "dels": 983,
-    "commits": 92
+    "total_count": 93,
+    "adds": 2814,
+    "dels": 995,
+    "commits": 93
   },
   "UnBArqDsw2026-2-Turma01/RepositorioTemplateEntrega1": {
     "total_count": 34,
@@ -1014,7 +1014,7 @@
     "commits": 0
   },
   "mdsreq-fga-unb/REQ-2026.2-T01-MaesGuerreiras": {
-    "total_count": 303,
+    "total_count": 354,
     "adds": 0,
     "dels": 0,
     "commits": 0
@@ -1032,7 +1032,7 @@
     "commits": 0
   },
   "mdsreq-fga-unb/REQ-2026.2-T01-SigCecp": {
-    "total_count": 154,
+    "total_count": 155,
     "adds": 0,
     "dels": 0,
     "commits": 0
@@ -1044,43 +1044,43 @@
     "commits": 0
   },
   "mdsreq-fga-unb/REQ-2026.2-T01-DUOC-Finance": {
-    "total_count": 426,
+    "total_count": 579,
     "adds": 0,
     "dels": 0,
     "commits": 0
   },
   "mdsreq-fga-unb/REQ-2026.2-T01-FutBoard": {
-    "total_count": 485,
+    "total_count": 575,
     "adds": 0,
     "dels": 0,
     "commits": 0
   },
   "mdsreq-fga-unb/REQ-2026.2-T01-Sigma": {
-    "total_count": 83,
+    "total_count": 428,
     "adds": 0,
     "dels": 0,
     "commits": 0
   },
   "mdsreq-fga-unb/REQ-2026.2-T01-IBRADA-NET": {
-    "total_count": 332,
+    "total_count": 476,
     "adds": 0,
     "dels": 0,
     "commits": 0
   },
   "mdsreq-fga-unb/REQ-2026.2-T02-ClinicaEscolaFBr": {
-    "total_count": 1136,
+    "total_count": 1246,
     "adds": 0,
     "dels": 0,
     "commits": 0
   },
   "mdsreq-fga-unb/REQ-2026.2-T02-RedeCafuringa": {
-    "total_count": 581,
+    "total_count": 1079,
     "adds": 0,
     "dels": 0,
     "commits": 0
   },
   "mdsreq-fga-unb/REQ-202562-T02-TSI-AutoPecas": {
-    "total_count": 244,
+    "total_count": 317,
     "adds": 0,
     "dels": 0,
     "commits": 0
@@ -1092,31 +1092,31 @@
     "commits": 9
   },
   "mdsreq-fga-unb/REQ-2026.2-T01-SpaceJam": {
-    "total_count": 191,
+    "total_count": 704,
     "adds": 0,
     "dels": 0,
     "commits": 0
   },
   "mdsreq-fga-unb/REQ-2026.2-T02-GameDuo": {
-    "total_count": 166,
+    "total_count": 276,
     "adds": 0,
     "dels": 0,
     "commits": 0
   },
   "mdsreq-fga-unb/REQ-2026.2-T02-UniCash": {
-    "total_count": 22,
+    "total_count": 521,
     "adds": 0,
     "dels": 0,
     "commits": 0
   },
   "mdsreq-fga-unb/REQ-2026.2-T02-MindCycle": {
-    "total_count": 148,
+    "total_count": 256,
     "adds": 0,
     "dels": 0,
     "commits": 0
   },
   "mdsreq-fga-unb/REQ-2026.2-T02-CyberSetor": {
-    "total_count": 412,
+    "total_count": 459,
     "adds": 0,
     "dels": 0,
     "commits": 0
