@@ -852,7 +852,7 @@
     "commits": 0
   },
   "mdsreq-fga-unb/REQ-2026.1-T01-VitalTech": {
-    "total_count": 188,
+    "total_count": 0,
     "adds": 0,
     "dels": 0,
     "commits": 0
@@ -942,16 +942,16 @@
     "commits": 34
   },
   "DiProjOrcestra/GR7-Seguro": {
-    "total_count": 0,
-    "adds": 0,
-    "dels": 0,
-    "commits": 0
+    "total_count": 443,
+    "adds": 11012,
+    "dels": 6448,
+    "commits": 114
   },
   "nicolejovita/nicolejovita": {
-    "total_count": 93,
-    "adds": 2814,
-    "dels": 995,
-    "commits": 93
+    "total_count": 94,
+    "adds": 2840,
+    "dels": 1021,
+    "commits": 94
   },
   "UnBArqDsw2026-2-Turma01/RepositorioTemplateEntrega1": {
     "total_count": 34,
@@ -1110,7 +1110,7 @@
     "commits": 0
   },
   "mdsreq-fga-unb/REQ-2026.2-T02-MindCycle": {
-    "total_count": 256,
+    "total_count": 258,
     "adds": 0,
     "dels": 0,
     "commits": 0
