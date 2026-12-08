@@ -36,7 +36,7 @@
     "commits": 0
   },
   "mdsreq-fga-unb/2021.2-DepBot": {
-    "total_count": 200,
+    "total_count": 0,
     "adds": 0,
     "dels": 0,
     "commits": 0
@@ -948,10 +948,10 @@
     "commits": 114
   },
   "nicolejovita/nicolejovita": {
-    "total_count": 99,
-    "adds": 2881,
-    "dels": 1062,
-    "commits": 99
+    "total_count": 100,
+    "adds": 2887,
+    "dels": 1068,
+    "commits": 100
   },
   "UnBArqDsw2026-2-Turma01/RepositorioTemplateEntrega1": {
     "total_count": 34,
